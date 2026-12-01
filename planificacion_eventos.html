@@ -155,23 +155,17 @@ const tiposPorCategoria = {
 
 // Espacios permitidos por tipo de evento
 const eventosPorEspacio = {
-  "Auditorio W": [
-    "Sesión Solemne de Aniversario Institucional", "Audiencia Pública de Rendición de Cuentas", "Aniversario de fundación de las facultades","Ceremonia Honoris Causa", "Ceremonias de graduación de grado y posgrado", "Socialización",
-    "Entrega de Reconocimiento", "Firma de convenios", "Momento Cívico", "Festival Internacional de Teatro Uniendo Pueblos FITUP", "Eventos que sean organizados por otras instituciones", "Congresos","Seminarios","Simposios","Encuentros","Talleres o jornadas","Otros"],
-
+  "Auditorio W": ["Sesión Solemne de Aniversario Institucional", "Audiencia Pública de Rendición de Cuentas", "Aniversario de fundación de las facultades","Ceremonia Honoris Causa", "Ceremonias de graduación de grado y posgrado", "Socialización",
+  "Entrega de Reconocimiento", "Firma de convenios", "Momento Cívico", "Festival Internacional de Teatro Uniendo Pueblos FITUP", "Eventos que sean organizados por otras instituciones", "Congresos","Seminarios","Simposios","Encuentros","Talleres o jornadas","Otros"],
   "Plazoleta": ["Ceremonia de bienvenida al inicio de periodo académico", "Festival Internacional de Teatro Uniendo Pueblos FITUP", "Casas abiertas de las facultades"],
-
   "Ágora del Corredor Cultural": ["Ferias emprendedoras", "Festival Internacional de Teatro Uniendo Pueblos FITUP", "Novatada Cultural Institucional", "Casas abiertas de las facultades"],
-
   "Auditorio V": ["Socialización", "Entrega de Reconocimiento", "Congresos","Seminarios","Simposios","Encuentros","Talleres o jornadas","Otros"],
-
   "Auditorio A": ["Socialización", "Festival Internacional de Teatro Uniendo Pueblos FITUP","Entrega de Reconocimiento", "Congresos","Seminarios","Simposios","Encuentros","Talleres o jornadas","Otros"],
-
   "Plaza de Integración": ["Ceremonia de bienvenida al inicio de periodo académico", "Casas abiertas de las facultades","Ferias emprendedoras", "Festival Internacional de Teatro Uniendo Pueblos FITUP","Novatada Cultural Institucional"],
-
   "Polideportivo": ["Campeonatos internos y externos"],
-
-  "Estadio Universitario": ["Campeonatos internos y externos"]
+  "Estadio Universitario": ["Campeonatos internos y externos"],
+  "Centro de Apoyo Madrid": ["Ceremonias de graduación de grado y posgrado"],
+  "Centro de Apoyo New York": ["Ceremonias de graduación de grado y posgrado"],
 };
 
 // Invertir a (Evento -> Espacios)
@@ -193,7 +187,11 @@ const capacidadesMaximas = {
   "Auditorio W": 336,
   "Ágora del Corredor Cultural": 400,
   "Plazoleta": 500,
-  "Plaza de Integración": 300
+  "Plaza de Integración": 300,
+  "Centro de Apoyo Madrid": 50,
+  "Centro de Apoyo New York": 50
+
+
 };
 const espaciosSinLimite = new Set(["Polideportivo", "Estadio Universitario"]);
 
